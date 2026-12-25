@@ -1,0 +1,395 @@
+Buildings:
+
+*blockhouse*
+*Officeblock*
+*Agricultural*
+*Farming*
+*Villa*
+*detached*
+*Detached*
+*Chirp*
+*chirp*
+*Tenement*
+*Highrise*
+*Processing*
+*Extractor*
+*Forestry*
+*Office*
+Cloverleaf Intersection
+Threeway Intersection
+RoundaboutL
+RoundaboutS  
+*Police*
+*Fire*
+department_store
+gherkin
+city_hall
+cathedral_of_cologne
+cinema
+shopping_center
+theatre
+london_eye_anim
+Expo Center
+Oppression Office
+Opera House
+Grand Mall
+SeaAndSky Scraper
+High Interest Tower
+Trash Mall
+Theater of Wonders
+Statue of Shopping
+Posh Mall
+Modern Art Museum
+Cathedral of Plentitude
+Servicing Services
+Transport Tower
+City Hall
+Court House
+Colossal Offices
+Stadium
+Winter Market 01
+Winter Market 01 Tree Sub
+Academic Library 01
+Academic Library 01 A
+LuxuryHotel
+Casino
+Zoo
+DrivingRange
+Boat Museum
+Traffic Park
+Lung of the City
+Climate Research Station
+Ziggurat Garden
+Central Park
+Floating Gardens
+Floating Garbage Collector
+Bird and Bee Haven
+Clock Tower
+Old Market Street
+Old Market Street Sub
+Sea Fortress
+Sea Fortress Sub
+The Statue of Colossalus
+amsterdam_palace
+arena
+*boulder*
+*cliff*
+*rock*
+*oil*
+*shop*
+
+Except:L1 3x3 Detached02
+Except:L4 2x2 Villa07
+Except:Forestry 4x3 Extractor03
+
+Props:
+
+# You can remove items by clicking with the mouse.
+
+# The items marked with yellow are important props.
+# They should probably not be skipped.
+# However, you can skip them if you absolutely want.
+
+#*shop*
+
+
+Hedge 01
+
+Hedge 02
+
+high-seesaw
+
+high-slide-complex
+
+high-spinning-wheel
+
+Microwave antenna
+
+Organic Shop 3d Sign 01
+
+Organic Shop 3d Sign 02
+
+Radio mast
+
+Rotating ac
+
+seesaw
+
+Slanted rooftop window 01
+
+Slanted rooftop window 03
+
+slide-complex
+
+Small Recycling Container 01
+
+Small Recycling Container 02
+
+Small Recycling Container 03
+
+Solar panel 01
+
+Solar panel 02
+
+Solar panel 03
+
+spinning-wheel
+
+Trash container 01
+
+Vending machine
+
+Wifi antenna
+
+High Flower Pot random
+
+High Swing set
+
+Satellite
+
+animated_billboard_big_anim_variation
+
+Bigbite sign
+
+Billboard_3D_variation
+
+Billboard_big_bigbite
+
+Billboard_big_bigbite_01
+
+Billboard_big_bigbite_02
+
+Billboard_big_bigbite_03
+
+billboard_big_Fallout
+
+billboard_big_Fallout_01
+
+billboard_big_Fallout_02
+
+billboard_big_Fallout_03
+
+billboard_big_Furniture
+
+billboard_big_Furniture_01
+
+billboard_big_Furniture_02
+
+billboard_big_Furniture_03
+
+Billboard_big_go_nuts
+
+Billboard_big_go_nuts_01
+
+Billboard_big_go_nuts_02
+
+Billboard_big_go_nuts_03
+
+Billboard_big_variation
+
+Billboard_big_variation_01
+
+Billboard_big_variation_02
+
+Billboard_big_variation_03
+
+Billboard_big_variation_04
+
+Billboard_big_yaxu
+
+Billboard_big_yaxu_01
+
+Billboard_big_yaxu_02
+
+Billboard_big_yaxu_03
+
+Billboard_medium_flat_bigbite_01
+
+Billboard_medium_flat_bigbite_02
+
+Billboard_medium_flat_go_nuts_01
+
+Billboard_medium_flat_go_nuts_02
+
+Billboard_medium_flat_variation_01
+
+Clown
+
+Logo_barber
+
+Octopus
+
+Rotating_morelloscone
+
+Rotating_squirrel
+
+Railway Crossing Long
+
+Railway Crossing Medium
+
+Railway Crossing Short
+
+Railway Crossing Very Long
+
+100 Speed Limit
+
+30 Speed Limit
+
+40 Speed Limit
+
+50 Speed Limit
+
+60 Speed Limit
+
+Avenue Light
+
+Bus Lane
+
+Bus Stop Large
+
+Bus Stop Small
+
+Electricity Box
+
+Fire Hydrant
+
+Info Terminal
+
+Manhole
+
+Motorway Overroad Signs
+
+Motorway Sign
+
+New Street Light
+
+New Street Light Avenue
+
+New Street Light Highway
+
+New Street Light Small Road
+
+No Left Turn Sign
+
+No Parking Sign
+
+No Right Turn Sign
+
+Parking Meter
+
+Random Street Prop
+
+Random Street Prop NoParking
+
+Sightseeing Bus Stop Large
+
+Sightseeing Bus Stop Small
+
+Stop Sign
+
+Street Name Sign
+
+Toll Boom Barrier
+
+Toll Road Light Double
+
+Toll Road Light Single
+
+dog-park-a-frame
+
+dog-park-hoop
+
+dog-park-sign
+
+dog-park-teeter-totter
+
+hedge
+
+hedge2
+
+High Flower Pot 01
+
+High Flower Pot 02
+
+High Flower Pot 03
+
+Abandoned Car 01
+
+Abandoned Car 02
+
+Standing Stone 01
+
+Standing Stone 02
+
+Standing Stone 03
+
+Standing Stone 04
+
+Standing Stone 05
+
+Standing Stone 06
+
+taxi_stand
+
+Yacht
+
+Tram Stop
+
+Tram Stop Sign
+
+Amusement Park Billboard Large 01
+
+Amusement Park Billboard Medium 01
+
+Bamboo Pot 01
+
+Bamboo Pot 02
+
+Bonsai Pot 01
+
+Bonsai Pot 02
+
+beergarden_sign
+
+billboard_pylon
+
+sliding_ad02
+
+Vehicles:
+*Tractor*
+*Camper*
+*Electric*
+*Truck*
+Sports-car
+Station-wagon
+Suv
+Scooter
+Hatchback
+*ChirpX*
+Police Car
+*Bus*
+*Train*
+Metro
+Aircraft Passenger
+Ship Cargo
+Metro Passenger
+Lorry
+*Van*
+hotdog-van
+Ambulance
+Hearse
+*Bicycle*
+Taxi
+beetle
+*Jeep*
+Pickup
+*Tram*
+Ferry
+Blimp
+*Monorail*
+*Biofuel*
+Hot Air Balloon 01
+Park Staff Vehicle 01
+Post Vehicle 01
+*Cargo*
+*Forrest*
