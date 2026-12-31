@@ -19,7 +19,7 @@ Check my Workshop for the Altengrad and Asturis save files. https://steamcommuni
 
 Prague - https://www.dveprahy.cz/ 1938,45,53,66,75,89,96
         - or many other map apps at https://geoportalpraha.cz/mapove-aplikace especially the "Praha Včera" Prague Yesterday with the sliding before/after view
-Pilsen - https://gis.plzen.eu/staremapy/ 1938,45,56,67,72,82,88,96
+        Pilsen - https://gis.plzen.eu/staremapy/ 1938,45,56,67,72,82,88,96
 Ostrava -https://mapy.ostrava.cz/historicke-mapy/mapa/ 1947/53,66,98
 Liberec - https://marushkapub.liberec.cz/ 1938,52/54,75/77,89
 Brno - https://gis.brno.cz/mapa/historicka-ortofota/ 1953,76,90
