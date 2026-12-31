@@ -15,7 +15,7 @@ alt50.png is the sketch of the "endgame" transportation map. At least for now.
 
 Check my Workshop for the Altengrad and Asturis save files. https://steamcommunity.com/id/akruas/myworkshopfiles/
 
-Map tools I frequently use in videos, mostly historical Aerial Views:
+**Map tools I frequently use in videos, mostly historical Aerial Views:**
 
 Prague - https://www.dveprahy.cz/ 1938,45,53,66,75,89,96
         - or many other map apps at https://geoportalpraha.cz/mapove-aplikace especially the "Praha Včera" Prague Yesterday with the sliding before/after view
